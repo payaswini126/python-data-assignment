@@ -1,0 +1,33 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /workspace/assignment-payaswini/python-data-assignment
+plugins: anyio-4.15.1
+collecting ... collected 24 items
+
+tests/test_books.py::test_parse_book_maps_fields PASSED                  [  4%]
+tests/test_books.py::test_fetch_books_dedupes_and_sends_params PASSED    [  8%]
+tests/test_books.py::test_fetch_books_wraps_network_errors PASSED        [ 12%]
+tests/test_books.py::test_fetch_books_rejects_bad_shape PASSED           [ 16%]
+tests/test_books.py::test_upsert_is_idempotent_and_updates PASSED        [ 20%]
+tests/test_books.py::test_main_end_to_end_with_mocked_api PASSED         [ 25%]
+tests/test_books.py::test_format_table_handles_empty PASSED              [ 29%]
+tests/test_csv.py::test_email_validation[a.b@example.co.in-True] PASSED  [ 33%]
+tests/test_csv.py::test_email_validation[x+tag@example.com-True] PASSED  [ 37%]
+tests/test_csv.py::test_email_validation[no-at.example.com-False] PASSED [ 41%]
+tests/test_csv.py::test_email_validation[a@b-False] PASSED               [ 45%]
+tests/test_csv.py::test_email_validation[a..b@example.com-False] PASSED  [ 50%]
+tests/test_csv.py::test_email_validation[a b@example.com-False] PASSED   [ 54%]
+tests/test_csv.py::test_import_counts_and_normalises PASSED              [ 58%]
+tests/test_csv.py::test_reimport_skips_existing PASSED                   [ 62%]
+tests/test_csv.py::test_missing_column_raises PASSED                     [ 66%]
+tests/test_csv.py::test_transaction_rolls_back_on_db_error PASSED        [ 70%]
+tests/test_csv.py::test_sample_file_imports PASSED                       [ 75%]
+tests/test_scores.py::test_fetch_scores_drops_invalid_rows PASSED        [ 79%]
+tests/test_scores.py::test_fetch_scores_requires_fields PASSED           [ 83%]
+tests/test_scores.py::test_summarise_average_and_groups PASSED           [ 87%]
+tests/test_scores.py::test_plot_writes_png PASSED                        [ 91%]
+tests/test_scores.py::test_against_bundled_mock_server PASSED            [ 95%]
+tests/test_scores.py::test_main_runs_with_bundled_mock PASSED            [100%]
+
+============================== 24 passed in 1.89s ==============================

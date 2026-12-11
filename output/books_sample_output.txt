@@ -1,0 +1,22 @@
+INFO Fetched 15 books (2568 reported by API)
+INFO Upserted 15 rows into books.db
++----+-------------------------------------------+----------------------------------+------+
+| #  | Title                                     | Author                           | Year |
++====+===========================================+==================================+======+
+| 1  | Learning Python                           | Mark Lutz, David Ascher          | 1999 |
+| 2  | Python programming                        | John M. Zelle                    | 2003 |
+| 3  | Core Python programming                   | Wesley Chun                      | 2006 |
+| 4  | Python programming in context             | Bradley N. Miller                | 2009 |
+| 5  | Black Hat Python                          | Justin Seitz, Tim Arnold         | 2014 |
+| 6  | Core Python Programming                   | R. Nageswara Rao                 | 2016 |
+| 7  | Murach's Python Programming (2nd Edition) | Joel Murach, Michael Urban       | 2016 |
+| 8  | Python Programming                        | Adam Stewart                     | 2016 |
+| 9  | Python                                    | Joshua Welsh                     | 2017 |
+| 10 | Python Programming                        | Naveen ,Kumar and Taneja Sheetal | 2017 |
+| 11 | Fundamentals of Python Programming        | Richard L. Halterman             | 2018 |
+| 12 | Introduction to Python Programming        | Gowrishankar S, Veena A          | 2018 |
+| 13 | Python Programming                        | Reema Thareja                    | 2019 |
+| 14 | Python Programming                        | Sarah Stewart                    | 2019 |
+| 15 | Python Programming Crash Course           | Alex Jaxson                      | 2022 |
++----+-------------------------------------------+----------------------------------+------+
+15 books stored in books.db

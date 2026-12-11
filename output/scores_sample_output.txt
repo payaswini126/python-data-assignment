@@ -1,0 +1,25 @@
+INFO Started bundled mock API at http://127.0.0.1:<free port>/api/scores
+Fetched 40 scores for 10 students across 4 subjects
+Overall average score: 64.55
+
+        average  highest  lowest  tests
+name                                   
+Sneha     78.25       89      70      4
+Meera     77.75       84      73      4
+Isha      74.00       77      71      4
+Diya      66.75       77      57      4
+Arjun     66.00       73      63      4
+Vihaan    59.00       65      45      4
+Rohan     57.25       63      47      4
+Ananya    57.00       64      51      4
+Aarav     56.50       70      47      4
+Kabir     53.00       63      45      4
+
+Average by subject:
+subject
+Physics        66.0
+Mathematics    64.4
+English        64.2
+Chemistry      63.6
+
+Chart saved to output/scores_chart.png

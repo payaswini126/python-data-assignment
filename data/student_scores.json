@@ -1,0 +1,245 @@
+{
+  "note": "Synthetic sample data generated for this assignment (random.seed(42)); not real students.",
+  "records": [
+    {
+      "student_id": 1,
+      "name": "Aarav",
+      "subject": "Mathematics",
+      "score": 47
+    },
+    {
+      "student_id": 1,
+      "name": "Aarav",
+      "subject": "Physics",
+      "score": 70
+    },
+    {
+      "student_id": 1,
+      "name": "Aarav",
+      "subject": "Chemistry",
+      "score": 55
+    },
+    {
+      "student_id": 1,
+      "name": "Aarav",
+      "subject": "English",
+      "score": 54
+    },
+    {
+      "student_id": 2,
+      "name": "Diya",
+      "subject": "Mathematics",
+      "score": 58
+    },
+    {
+      "student_id": 2,
+      "name": "Diya",
+      "subject": "Physics",
+      "score": 77
+    },
+    {
+      "student_id": 2,
+      "name": "Diya",
+      "subject": "Chemistry",
+      "score": 57
+    },
+    {
+      "student_id": 2,
+      "name": "Diya",
+      "subject": "English",
+      "score": 75
+    },
+    {
+      "student_id": 3,
+      "name": "Kabir",
+      "subject": "Mathematics",
+      "score": 63
+    },
+    {
+      "student_id": 3,
+      "name": "Kabir",
+      "subject": "Physics",
+      "score": 58
+    },
+    {
+      "student_id": 3,
+      "name": "Kabir",
+      "subject": "Chemistry",
+      "score": 46
+    },
+    {
+      "student_id": 3,
+      "name": "Kabir",
+      "subject": "English",
+      "score": 45
+    },
+    {
+      "student_id": 4,
+      "name": "Ananya",
+      "subject": "Mathematics",
+      "score": 51
+    },
+    {
+      "student_id": 4,
+      "name": "Ananya",
+      "subject": "Physics",
+      "score": 52
+    },
+    {
+      "student_id": 4,
+      "name": "Ananya",
+      "subject": "Chemistry",
+      "score": 61
+    },
+    {
+      "student_id": 4,
+      "name": "Ananya",
+      "subject": "English",
+      "score": 64
+    },
+    {
+      "student_id": 5,
+      "name": "Rohan",
+      "subject": "Mathematics",
+      "score": 58
+    },
+    {
+      "student_id": 5,
+      "name": "Rohan",
+      "subject": "Physics",
+      "score": 47
+    },
+    {
+      "student_id": 5,
+      "name": "Rohan",
+      "subject": "Chemistry",
+      "score": 63
+    },
+    {
+      "student_id": 5,
+      "name": "Rohan",
+      "subject": "English",
+      "score": 61
+    },
+    {
+      "student_id": 6,
+      "name": "Meera",
+      "subject": "Mathematics",
+      "score": 73
+    },
+    {
+      "student_id": 6,
+      "name": "Meera",
+      "subject": "Physics",
+      "score": 80
+    },
+    {
+      "student_id": 6,
+      "name": "Meera",
+      "subject": "Chemistry",
+      "score": 84
+    },
+    {
+      "student_id": 6,
+      "name": "Meera",
+      "subject": "English",
+      "score": 74
+    },
+    {
+      "student_id": 7,
+      "name": "Vihaan",
+      "subject": "Mathematics",
+      "score": 64
+    },
+    {
+      "student_id": 7,
+      "name": "Vihaan",
+      "subject": "Physics",
+      "score": 65
+    },
+    {
+      "student_id": 7,
+      "name": "Vihaan",
+      "subject": "Chemistry",
+      "score": 45
+    },
+    {
+      "student_id": 7,
+      "name": "Vihaan",
+      "subject": "English",
+      "score": 62
+    },
+    {
+      "student_id": 8,
+      "name": "Isha",
+      "subject": "Mathematics",
+      "score": 77
+    },
+    {
+      "student_id": 8,
+      "name": "Isha",
+      "subject": "Physics",
+      "score": 75
+    },
+    {
+      "student_id": 8,
+      "name": "Isha",
+      "subject": "Chemistry",
+      "score": 71
+    },
+    {
+      "student_id": 8,
+      "name": "Isha",
+      "subject": "English",
+      "score": 73
+    },
+    {
+      "student_id": 9,
+      "name": "Arjun",
+      "subject": "Mathematics",
+      "score": 64
+    },
+    {
+      "student_id": 9,
+      "name": "Arjun",
+      "subject": "Physics",
+      "score": 63
+    },
+    {
+      "student_id": 9,
+      "name": "Arjun",
+      "subject": "Chemistry",
+      "score": 73
+    },
+    {
+      "student_id": 9,
+      "name": "Arjun",
+      "subject": "English",
+      "score": 64
+    },
+    {
+      "student_id": 10,
+      "name": "Sneha",
+      "subject": "Mathematics",
+      "score": 89
+    },
+    {
+      "student_id": 10,
+      "name": "Sneha",
+      "subject": "Physics",
+      "score": 73
+    },
+    {
+      "student_id": 10,
+      "name": "Sneha",
+      "subject": "Chemistry",
+      "score": 81
+    },
+    {
+      "student_id": 10,
+      "name": "Sneha",
+      "subject": "English",
+      "score": 70
+    }
+  ]
+}

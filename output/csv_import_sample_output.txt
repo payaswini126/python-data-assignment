@@ -1,0 +1,8 @@
+  - line 5: invalid email 'ananya.rao@example'
+  - line 8: invalid email ''
+  - line 9: invalid email 'isha nair@example.com'
+  - line 12: duplicate email diya.patel@example.com
+  - line 13: missing name
+  - line 15: invalid email 'priya..das@example.com'
+rows read: 14 | inserted: 8 | skipped (duplicates): 1 | invalid: 5
+users table now holds 8 rows (users.db)

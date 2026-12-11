@@ -1,0 +1,12 @@
+INFO Started bundled mock API at http://127.0.0.1:32977/api/scores
+Fetched 40 scores for 10 students across 4 subjects
+Overall average score: 64.55
+
+             average  highest  lowest  tests
+subject                                     
+Physics         66.0       80      47     10
+Mathematics     64.4       89      47     10
+English         64.2       75      45     10
+Chemistry       63.6       84      45     10
+
+Chart saved to output/scores_by_subject.png
